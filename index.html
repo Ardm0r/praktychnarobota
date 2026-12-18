@@ -1,0 +1,154 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо — Буяненко Володимир</title>
+    <style>
+        body {
+            background-color: #ffcc99;
+            font-family: Georgia, 'Times New Roman', serif;
+            margin: 0;
+            padding: 10px;
+            color: #1a1a1a;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .box {
+            border: 1px solid #8c5a3c;
+            border-radius: 10px;
+            background-color: #ffc58f;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 15px !important;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+        .credo {
+            text-align: center;
+            font-size: 14px;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .row {
+            display: flex;
+            align-items: stretch;
+            gap: 25px;
+        }
+
+        .photo-box {
+            flex: 0 0 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .photo-box img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 1px solid #8c5a3c;
+        }
+
+        .text-box {
+            flex: 1;
+            background-color: #c2875e;
+            border-radius: 15px;
+            padding: 20px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .text-box p {
+            margin: 6px 0;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 13px;
+            padding: 12px !important;
+        }
+
+        @media (max-width: 700px) {
+            .row {
+                flex-direction: column;
+                align-items: center;
+            }
+            .text-box {
+                width: 100%;
+                box-sizing: border-box;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="box">
+            <h1>ПОРТФОЛІО</h1>
+        </header>
+
+        <section class="box">
+            <div class="credo">МОЄ ЖИТТЄВЕ КРЕДО — ЗАВЖДИ ВПЕРЕД</div>
+            <div class="row">
+                <div class="photo-box">
+                    <img src="mushroom.jpg" alt="Мухомор">
+                </div>
+                <div class="text-box">
+                    <p><strong>Ім'я та прізвище:</strong> Буяненко Володимир</p>
+                    <p><strong>Дата народження:</strong> 26.08.2010</p>
+                    <p><strong>Місце навчання:</strong> Ніжинський ліцей</p>
+                    <p><strong>Сфери інтересів:</strong> спати</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="box">
+            <div class="row">
+                <div class="photo-box">
+                    <img src="lion.png" alt="Білий лев">
+                </div>
+                <div class="text-box">
+                    <p><strong>Улюблена справа:</strong> спати</p>
+                    <p><strong>Чому:</strong> відпочинок і відновлення сил</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="box">
+            <div class="row">
+                <div class="photo-box">
+                    <img src="parrot.png" alt="Веселий папуга">
+                </div>
+                <div class="text-box">
+                    <p><strong>Хобі:</strong> грати в комп'ютер</p>
+                    <p><strong>Що роблю:</strong> проходжу ігри та відпочиваю онлайн</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="box">
+            2026 © Buyanenkovolodymyrrrr
+        </footer>
+    </div>
+
+</body>
+</html>
